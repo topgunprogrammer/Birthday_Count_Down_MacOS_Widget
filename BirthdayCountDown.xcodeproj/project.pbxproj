@@ -6,14 +6,69 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		439683362EA39629007C6E9A /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 439683352EA39629007C6E9A /* WidgetKit.framework */; };
+		439683382EA39629007C6E9A /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 439683372EA39629007C6E9A /* SwiftUI.framework */; };
+		439683472EA3962A007C6E9A /* BirthdayCountDownWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 439683332EA39629007C6E9A /* BirthdayCountDownWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		439683512EA39ABA007C6E9A /* CountdownUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439683502EA39760007C6E9A /* CountdownUtils.swift */; };
+		439683522EA39ABA007C6E9A /* CountdownUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439683502EA39760007C6E9A /* CountdownUtils.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		439683452EA3962A007C6E9A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 439683192EA395F7007C6E9A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 439683322EA39629007C6E9A;
+			remoteInfo = BirthdayCountDownWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4396834C2EA3962A007C6E9A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				439683472EA3962A007C6E9A /* BirthdayCountDownWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		439683212EA395F7007C6E9A /* BirthdayCountDown.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BirthdayCountDown.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		439683332EA39629007C6E9A /* BirthdayCountDownWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BirthdayCountDownWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		439683352EA39629007C6E9A /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		439683372EA39629007C6E9A /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		4396834E2EA39717007C6E9A /* BirthdayCountDownWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BirthdayCountDownWidgetExtension.entitlements; sourceTree = "<group>"; };
+		439683502EA39760007C6E9A /* CountdownUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountdownUtils.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		439683482EA3962A007C6E9A /* Exceptions for "BirthdayCountDownWidget" folder in "BirthdayCountDownWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 439683322EA39629007C6E9A /* BirthdayCountDownWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		439683232EA395F7007C6E9A /* BirthdayCountDown */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = BirthdayCountDown;
+			sourceTree = "<group>";
+		};
+		439683392EA39629007C6E9A /* BirthdayCountDownWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				439683482EA3962A007C6E9A /* Exceptions for "BirthdayCountDownWidget" folder in "BirthdayCountDownWidgetExtension" target */,
+			);
+			path = BirthdayCountDownWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,13 +81,26 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		439683302EA39629007C6E9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				439683382EA39629007C6E9A /* SwiftUI.framework in Frameworks */,
+				439683362EA39629007C6E9A /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		439683182EA395F7007C6E9A = {
 			isa = PBXGroup;
 			children = (
+				4396834F2EA39748007C6E9A /* Shared */,
+				4396834E2EA39717007C6E9A /* BirthdayCountDownWidgetExtension.entitlements */,
 				439683232EA395F7007C6E9A /* BirthdayCountDown */,
+				439683392EA39629007C6E9A /* BirthdayCountDownWidget */,
+				439683342EA39629007C6E9A /* Frameworks */,
 				439683222EA395F7007C6E9A /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +109,26 @@
 			isa = PBXGroup;
 			children = (
 				439683212EA395F7007C6E9A /* BirthdayCountDown.app */,
+				439683332EA39629007C6E9A /* BirthdayCountDownWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		439683342EA39629007C6E9A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				439683352EA39629007C6E9A /* WidgetKit.framework */,
+				439683372EA39629007C6E9A /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4396834F2EA39748007C6E9A /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				439683502EA39760007C6E9A /* CountdownUtils.swift */,
+			);
+			path = Shared;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +141,12 @@
 				4396831D2EA395F7007C6E9A /* Sources */,
 				4396831E2EA395F7007C6E9A /* Frameworks */,
 				4396831F2EA395F7007C6E9A /* Resources */,
+				4396834C2EA3962A007C6E9A /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				439683462EA3962A007C6E9A /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				439683232EA395F7007C6E9A /* BirthdayCountDown */,
@@ -69,6 +157,28 @@
 			productName = BirthdayCountDown;
 			productReference = 439683212EA395F7007C6E9A /* BirthdayCountDown.app */;
 			productType = "com.apple.product-type.application";
+		};
+		439683322EA39629007C6E9A /* BirthdayCountDownWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 439683492EA3962A007C6E9A /* Build configuration list for PBXNativeTarget "BirthdayCountDownWidgetExtension" */;
+			buildPhases = (
+				4396832F2EA39629007C6E9A /* Sources */,
+				439683302EA39629007C6E9A /* Frameworks */,
+				439683312EA39629007C6E9A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				439683392EA39629007C6E9A /* BirthdayCountDownWidget */,
+			);
+			name = BirthdayCountDownWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = BirthdayCountDownWidgetExtension;
+			productReference = 439683332EA39629007C6E9A /* BirthdayCountDownWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +191,9 @@
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
 					439683202EA395F7007C6E9A = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					439683322EA39629007C6E9A = {
 						CreatedOnToolsVersion = 26.0.1;
 					};
 				};
@@ -100,12 +213,20 @@
 			projectRoot = "";
 			targets = (
 				439683202EA395F7007C6E9A /* BirthdayCountDown */,
+				439683322EA39629007C6E9A /* BirthdayCountDownWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		4396831F2EA395F7007C6E9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		439683312EA39629007C6E9A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -119,10 +240,27 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				439683512EA39ABA007C6E9A /* CountdownUtils.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4396832F2EA39629007C6E9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				439683522EA39ABA007C6E9A /* CountdownUtils.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		439683462EA3962A007C6E9A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 439683322EA39629007C6E9A /* BirthdayCountDownWidgetExtension */;
+			targetProxy = 439683452EA3962A007C6E9A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		4396832A2EA395F8007C6E9A /* Debug */ = {
@@ -250,6 +388,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BirthdayCountDown/BirthdayCountDown.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -259,6 +399,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Birthday Count Down";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -267,6 +408,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.topgunprogrammer.BirthdayCountDown;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -282,6 +424,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BirthdayCountDown/BirthdayCountDown.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -291,6 +435,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Birthday Count Down";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -299,10 +444,79 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.topgunprogrammer.BirthdayCountDown;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4396834A2EA3962A007C6E9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = BirthdayCountDownWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WVH4RKRNK9;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BirthdayCountDownWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Birthday Count Down Widget";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.topgunprogrammer.BirthdayCountDown.BirthdayCountDownWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4396834B2EA3962A007C6E9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = BirthdayCountDownWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WVH4RKRNK9;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BirthdayCountDownWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Birthday Count Down Widget";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.topgunprogrammer.BirthdayCountDown.BirthdayCountDownWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -326,6 +540,15 @@
 			buildConfigurations = (
 				4396832D2EA395F8007C6E9A /* Debug */,
 				4396832E2EA395F8007C6E9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		439683492EA3962A007C6E9A /* Build configuration list for PBXNativeTarget "BirthdayCountDownWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4396834A2EA3962A007C6E9A /* Debug */,
+				4396834B2EA3962A007C6E9A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
